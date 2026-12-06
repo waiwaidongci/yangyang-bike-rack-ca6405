@@ -1,0 +1,422 @@
+{
+  "sites": [
+    "clinic_back",
+    "hall_north",
+    "library_lane",
+    "market_west",
+    "plaza_edge",
+    "studio_row"
+  ],
+  "truth": {
+    "clinic_back": {
+      "rack_totals": {
+        "angled_rail": 48,
+        "cargo_bay": 26,
+        "compact_post": 127,
+        "standard_loop": 64
+      },
+      "top_visits": 127,
+      "winner_set": [
+        "compact_post"
+      ]
+    },
+    "hall_north": {
+      "rack_totals": {
+        "angled_rail": 87,
+        "cargo_bay": 81,
+        "compact_post": 35,
+        "standard_loop": 67
+      },
+      "top_visits": 87,
+      "winner_set": [
+        "angled_rail"
+      ]
+    },
+    "library_lane": {
+      "rack_totals": {
+        "angled_rail": 43,
+        "cargo_bay": 19,
+        "compact_post": 127,
+        "standard_loop": 65
+      },
+      "top_visits": 127,
+      "winner_set": [
+        "compact_post"
+      ]
+    },
+    "market_west": {
+      "rack_totals": {
+        "angled_rail": 31,
+        "cargo_bay": 96,
+        "compact_post": 37,
+        "standard_loop": 74
+      },
+      "top_visits": 96,
+      "winner_set": [
+        "cargo_bay"
+      ]
+    },
+    "plaza_edge": {
+      "rack_totals": {
+        "angled_rail": 73,
+        "cargo_bay": 154,
+        "compact_post": 26,
+        "standard_loop": 42
+      },
+      "top_visits": 154,
+      "winner_set": [
+        "cargo_bay"
+      ]
+    },
+    "studio_row": {
+      "rack_totals": {
+        "angled_rail": 86,
+        "cargo_bay": 75,
+        "compact_post": 35,
+        "standard_loop": 68
+      },
+      "top_visits": 86,
+      "winner_set": [
+        "angled_rail"
+      ]
+    }
+  },
+  "cells_final": {
+    "map_jia": {
+      "clinic_back": {
+        "map_id": "map_jia",
+        "site": "clinic_back",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "hall_north": {
+        "map_id": "map_jia",
+        "site": "hall_north",
+        "sealed_rack": "standard_loop",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "miss",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 0
+      },
+      "library_lane": {
+        "map_id": "map_jia",
+        "site": "library_lane",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "unknown",
+        "voided_by": "AL-W39-L04",
+        "void_seq": 16,
+        "vote": 0
+      },
+      "market_west": {
+        "map_id": "map_jia",
+        "site": "market_west",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "plaza_edge": {
+        "map_id": "map_jia",
+        "site": "plaza_edge",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "studio_row": {
+        "map_id": "map_jia",
+        "site": "studio_row",
+        "sealed_rack": "standard_loop",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "miss",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 0
+      }
+    },
+    "map_yi": {
+      "clinic_back": {
+        "map_id": "map_yi",
+        "site": "clinic_back",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "unknown",
+        "voided_by": "AL-W38-C03",
+        "void_seq": 13,
+        "vote": 0
+      },
+      "hall_north": {
+        "map_id": "map_yi",
+        "site": "hall_north",
+        "sealed_rack": "angled_rail",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "unknown",
+        "voided_by": "AL-W38-H01",
+        "void_seq": 7,
+        "vote": 0
+      },
+      "library_lane": {
+        "map_id": "map_yi",
+        "site": "library_lane",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "market_west": {
+        "map_id": "map_yi",
+        "site": "market_west",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "unknown",
+        "voided_by": "AL-W38-M05",
+        "void_seq": 19,
+        "vote": 0
+      },
+      "plaza_edge": {
+        "map_id": "map_yi",
+        "site": "plaza_edge",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "studio_row": {
+        "map_id": "map_yi",
+        "site": "studio_row",
+        "sealed_rack": "angled_rail",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "unknown",
+        "voided_by": "AL-W38-S02",
+        "void_seq": 10,
+        "vote": 0
+      }
+    }
+  },
+  "scoreboard_final": {
+    "map_jia": {
+      "hits": 3,
+      "misses": 2,
+      "unknown": 1,
+      "valid_votes": 3
+    },
+    "map_yi": {
+      "hits": 2,
+      "misses": 0,
+      "unknown": 4,
+      "valid_votes": 2
+    }
+  },
+  "gates_final": {
+    "map_jia": {
+      "candidate": "map_jia",
+      "candidate_valid_votes": 3,
+      "opponent_valid_votes": {
+        "map_yi": 2
+      },
+      "best_opponent_votes": 2,
+      "strict_lead_margin": 1,
+      "passes_worst_case": true,
+      "optimistic_if_voids_restored": 4
+    },
+    "map_yi": {
+      "candidate": "map_yi",
+      "candidate_valid_votes": 2,
+      "opponent_valid_votes": {
+        "map_jia": 3
+      },
+      "best_opponent_votes": 3,
+      "strict_lead_margin": -1,
+      "passes_worst_case": false,
+      "optimistic_if_voids_restored": 6
+    }
+  },
+  "initial_cells_after_reveal": {
+    "map_jia": {
+      "clinic_back": {
+        "map_id": "map_jia",
+        "site": "clinic_back",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "hall_north": {
+        "map_id": "map_jia",
+        "site": "hall_north",
+        "sealed_rack": "standard_loop",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "miss",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 0
+      },
+      "library_lane": {
+        "map_id": "map_jia",
+        "site": "library_lane",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "market_west": {
+        "map_id": "map_jia",
+        "site": "market_west",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "plaza_edge": {
+        "map_id": "map_jia",
+        "site": "plaza_edge",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "studio_row": {
+        "map_id": "map_jia",
+        "site": "studio_row",
+        "sealed_rack": "standard_loop",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "miss",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 0
+      }
+    },
+    "map_yi": {
+      "clinic_back": {
+        "map_id": "map_yi",
+        "site": "clinic_back",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "hall_north": {
+        "map_id": "map_yi",
+        "site": "hall_north",
+        "sealed_rack": "angled_rail",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "library_lane": {
+        "map_id": "map_yi",
+        "site": "library_lane",
+        "sealed_rack": "compact_post",
+        "winner_set": [
+          "compact_post"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "market_west": {
+        "map_id": "map_yi",
+        "site": "market_west",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "plaza_edge": {
+        "map_id": "map_yi",
+        "site": "plaza_edge",
+        "sealed_rack": "cargo_bay",
+        "winner_set": [
+          "cargo_bay"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      },
+      "studio_row": {
+        "map_id": "map_yi",
+        "site": "studio_row",
+        "sealed_rack": "angled_rail",
+        "winner_set": [
+          "angled_rail"
+        ],
+        "status": "hit",
+        "voided_by": null,
+        "void_seq": null,
+        "vote": 1
+      }
+    }
+  }
+}

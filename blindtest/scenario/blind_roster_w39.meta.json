@@ -1,0 +1,8 @@
+{
+  "name": "haixing-bike-rack-pilot-w39.json",
+  "rows": 180,
+  "sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+  "generator": "src.domain.fixture.sample_rows",
+  "seed": 42016,
+  "role": "common blind roster: new-point size shares + revealed rack modes"
+}

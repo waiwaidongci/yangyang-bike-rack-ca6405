@@ -1,0 +1,6 @@
+{
+  "ledger": "/workspace/blindtest/output/ledger.jsonl",
+  "records": 23,
+  "broken_hash_chain_seq": [],
+  "chain_valid": true
+}

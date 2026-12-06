@@ -1,0 +1,137 @@
+{
+  "feed_id": "haixing-blind-w39-alias-feed-01",
+  "description": "晚到别名记录与开班请求的并发入账流。items 按 arrived_at 的到达顺序处理；台账 seq 即入账先后。别名确认只把被证实那张图在该点的票记为 unknown，对手票不动。",
+  "timezone": "+08:00",
+  "window": "2026-12-06T08:35:00+08:00/2026-12-06T09:15:00+08:00",
+  "items": [
+    {
+      "kind": "open",
+      "request_id": "K-01",
+      "arrived_at": "2026-12-06T08:35:00+08:00",
+      "map_id": "map_yi",
+      "capacity": 6,
+      "requested_by": "duty-officer-chen",
+      "note": "盲测初盘图乙 6 点全中，申请 W39 首班六点各一台试摆"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-02",
+      "arrived_at": "2026-12-06T08:37:00+08:00",
+      "map_id": "map_yi",
+      "capacity": 4,
+      "requested_by": "duty-officer-chen",
+      "note": "加开第二个班，预算 4 台，按轮换优先覆盖不同架型"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-W38-H01",
+      "arrived_at": "2026-12-06T08:41:00+08:00",
+      "map_id": "map_yi",
+      "alias": "hall-north-old",
+      "canonical_site": "hall_north",
+      "confirms_training": true,
+      "source": "street-alias-registry-late-arrival",
+      "evidence": "别名登记册晚到页：W38 训练批次以 hall-north-old 录入的 30 行即 hall_north 点位观测，证实图乙用该点训练过"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-03",
+      "arrived_at": "2026-12-06T08:43:00+08:00",
+      "map_id": "map_yi",
+      "capacity": 6,
+      "requested_by": "duty-officer-chen",
+      "note": "别名只作废图乙在 hall_north 的票，当时图乙仍 5:4 领先，最不利门槛通过，继续开班"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-W38-S02",
+      "arrived_at": "2026-12-06T08:47:00+08:00",
+      "map_id": "map_yi",
+      "alias": "studio-row-old",
+      "canonical_site": "studio_row",
+      "confirms_training": true,
+      "source": "street-alias-registry-late-arrival",
+      "evidence": "W38 批次 studio-row-old 键与 studio_row 同一停车点，证实图乙用该点训练过"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-04",
+      "arrived_at": "2026-12-06T08:49:00+08:00",
+      "map_id": "map_yi",
+      "capacity": 6,
+      "requested_by": "duty-officer-chen",
+      "note": "两次别名作废后比分 4:4 并列，图乙失去领先，按规程停开新班"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-W38-C03",
+      "arrived_at": "2026-12-06T08:53:00+08:00",
+      "map_id": "map_yi",
+      "alias": "clinic-back-w38",
+      "canonical_site": "clinic_back",
+      "confirms_training": true,
+      "source": "street-alias-registry-late-arrival",
+      "evidence": "W38 批次 clinic-back-w38 即 clinic_back，证实图乙用该点训练过"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-05",
+      "arrived_at": "2026-12-06T08:55:00+08:00",
+      "map_id": "map_jia",
+      "capacity": 6,
+      "requested_by": "reviewer-wang",
+      "note": "图乙再失一票后图甲 4:3 领先，最不利名单仍领先，改以图甲开班"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-W39-L04",
+      "arrived_at": "2026-12-06T09:00:00+08:00",
+      "map_id": "map_jia",
+      "alias": "lib-lane-03",
+      "canonical_site": "library_lane",
+      "confirms_training": true,
+      "source": "street-alias-registry-late-arrival",
+      "evidence": "晚到别名页证实 lib-lane-03 即 library_lane；图甲训练批次 haixing-bike-rack-pilot-w39.json 与盲测名单同批同 SHA，确用该点训练，图甲此票记未知；图乙在该点的有效票保留"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-06",
+      "arrived_at": "2026-12-06T09:02:00+08:00",
+      "map_id": "map_jia",
+      "capacity": 6,
+      "requested_by": "reviewer-wang",
+      "note": "图甲 library_lane 票作废后比分 3:3 并列，图甲失去领先，停开新班"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-W38-M05",
+      "arrived_at": "2026-12-06T09:06:00+08:00",
+      "map_id": "map_yi",
+      "alias": "market-west-old",
+      "canonical_site": "market_west",
+      "confirms_training": true,
+      "source": "street-alias-registry-late-arrival",
+      "evidence": "W38 批次 market-west-old 即 market_west，证实图乙用该点训练过"
+    },
+    {
+      "kind": "alias",
+      "record_id": "AL-X-UNVERIFIED-06",
+      "arrived_at": "2026-12-06T09:10:00+08:00",
+      "map_id": "map_jia",
+      "alias": "market-west-claim",
+      "canonical_site": "market_west",
+      "confirms_training": false,
+      "source": "unknown-forwarded-note",
+      "evidence": "来源不明的转抄别名条，无法与图甲训练清单或点位登记互相印证，不构成训练证实，不改变任何票"
+    },
+    {
+      "kind": "open",
+      "request_id": "K-07",
+      "arrived_at": "2026-12-06T09:15:00+08:00",
+      "map_id": "map_jia",
+      "capacity": 6,
+      "requested_by": "reviewer-wang",
+      "note": "全部别名入账后图甲有效票 3、图乙 2；全名单最不利情形下图甲仍领先，以图甲开收尾班，已开各班按各自原图交接"
+    }
+  ]
+}

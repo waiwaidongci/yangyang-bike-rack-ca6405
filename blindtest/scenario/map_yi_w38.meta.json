@@ -1,0 +1,14 @@
+{
+  "name": "haixing-bike-rack-ca-w38.json",
+  "rows": 180,
+  "sha256": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+  "generator": "blindtest.scenario.build_map_b_rows",
+  "seed": 20260339,
+  "site_alias_intake_keys": {
+    "hall_north": "hall-north-old",
+    "studio_row": "studio-row-old",
+    "clinic_back": "clinic-back-w38",
+    "market_west": "market-west-old"
+  },
+  "role": "approved Map 乙 training batch (prior W38 survey regime); four points are keyed by late-record aliases"
+}

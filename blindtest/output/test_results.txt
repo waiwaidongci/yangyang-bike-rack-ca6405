@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-8.4.2, pluggy-1.7.0 -- /opt/solo2611/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/blindtest
+plugins: anyio-4.16.0
+collecting ... collected 11 items
+
+tests/test_rules.py::test_tie_for_first_counts_as_one_vote PASSED        [  9%]
+tests/test_rules.py::test_each_site_equally_weighted PASSED              [ 18%]
+tests/test_rules.py::test_alias_voids_only_named_map_cell_and_keeps_opponent_vote PASSED [ 27%]
+tests/test_rules.py::test_non_confirming_alias_changes_nothing PASSED    [ 36%]
+tests/test_rules.py::test_worst_case_gate_requires_strict_lead_after_voids PASSED [ 45%]
+tests/test_rules.py::test_ledger_chain_and_point_in_time_readback PASSED [ 54%]
+tests/test_rules.py::test_concurrent_posts_get_contiguous_ordered_seqs PASSED [ 63%]
+tests/test_rules.py::test_ca_records_match_production_evaluate_exactly PASSED [ 72%]
+tests/test_rules.py::test_event_feed_is_ordered_and_well_formed PASSED   [ 81%]
+tests/test_rules.py::test_full_scenario_run_end_to_end PASSED            [ 90%]
+tests/test_rules.py::test_concurrent_feed_processing_serialized_by_ledger PASSED [100%]
+
+============================== 11 passed in 0.54s ==============================

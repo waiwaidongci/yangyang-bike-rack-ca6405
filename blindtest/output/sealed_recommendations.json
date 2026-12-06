@@ -1,0 +1,105 @@
+{
+  "sealed_at": "2026-12-06T08:30:00+08:00",
+  "protocol": "blind-selection-v1",
+  "commitment_sha256": "e6bda48f1c9fffee87343e6664c71091bb9b00558f9ff6729e8cddf4fa6284c2",
+  "roster_name": "haixing-bike-rack-pilot-w39.json",
+  "roster_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+  "maps": {
+    "map_jia": {
+      "map_label": "图甲·W39全量对应图",
+      "training_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "sealed_picks": {
+        "clinic_back": {
+          "rack_type": "compact_post",
+          "association_lift": 0.70679235,
+          "required_width_cm": 70,
+          "available_width_cm": 102,
+          "fits_clearance": true
+        },
+        "hall_north": {
+          "rack_type": "standard_loop",
+          "association_lift": 0.33765564,
+          "required_width_cm": 105,
+          "available_width_cm": 120,
+          "fits_clearance": true
+        },
+        "library_lane": {
+          "rack_type": "compact_post",
+          "association_lift": 0.7720552,
+          "required_width_cm": 70,
+          "available_width_cm": 95,
+          "fits_clearance": true
+        },
+        "market_west": {
+          "rack_type": "cargo_bay",
+          "association_lift": 0.65167797,
+          "required_width_cm": 165,
+          "available_width_cm": 230,
+          "fits_clearance": true
+        },
+        "plaza_edge": {
+          "rack_type": "cargo_bay",
+          "association_lift": 0.71969863,
+          "required_width_cm": 165,
+          "available_width_cm": 180,
+          "fits_clearance": true
+        },
+        "studio_row": {
+          "rack_type": "standard_loop",
+          "association_lift": 0.31274159,
+          "required_width_cm": 105,
+          "available_width_cm": 149,
+          "fits_clearance": true
+        }
+      }
+    },
+    "map_yi": {
+      "map_label": "图乙·W38邻区对应图",
+      "training_sha256": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+      "sealed_picks": {
+        "clinic_back": {
+          "rack_type": "compact_post",
+          "association_lift": 0.74045884,
+          "required_width_cm": 70,
+          "available_width_cm": 102,
+          "fits_clearance": true
+        },
+        "hall_north": {
+          "rack_type": "angled_rail",
+          "association_lift": 0.19705071,
+          "required_width_cm": 90,
+          "available_width_cm": 120,
+          "fits_clearance": true
+        },
+        "library_lane": {
+          "rack_type": "compact_post",
+          "association_lift": 0.79760681,
+          "required_width_cm": 70,
+          "available_width_cm": 95,
+          "fits_clearance": true
+        },
+        "market_west": {
+          "rack_type": "cargo_bay",
+          "association_lift": 0.64443398,
+          "required_width_cm": 165,
+          "available_width_cm": 230,
+          "fits_clearance": true
+        },
+        "plaza_edge": {
+          "rack_type": "cargo_bay",
+          "association_lift": 0.71332166,
+          "required_width_cm": 165,
+          "available_width_cm": 180,
+          "fits_clearance": true
+        },
+        "studio_row": {
+          "rack_type": "angled_rail",
+          "association_lift": 0.1737924,
+          "required_width_cm": 90,
+          "available_width_cm": 149,
+          "fits_clearance": true
+        }
+      }
+    }
+  }
+}

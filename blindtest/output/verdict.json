@@ -1,0 +1,60 @@
+{
+  "adjudicated_at": "2026-12-06T09:20:00+08:00",
+  "rule": "full-roster worst-case strict lead on valid votes after all alias confirmations",
+  "champion_map_id": "map_jia",
+  "champion_label": "图甲·W39全量对应图",
+  "rule_statement": "全名单 6 点、各点等权；别名作废票记 unknown 且不补票。最不利（作废票对该图零贡献、对手有效票全部保留）情形下 图甲·W39全量对应图 有效票 3 仍严格领先 图乙·W38邻区对应图 2，故以 图甲·W39全量对应图 为胜图；并发阶段已开班次按各自开班时原图交接。",
+  "final_scoreboard": {
+    "map_jia": {
+      "hits": 3,
+      "misses": 2,
+      "unknown": 1,
+      "valid_votes": 3
+    },
+    "map_yi": {
+      "hits": 2,
+      "misses": 0,
+      "unknown": 4,
+      "valid_votes": 2
+    }
+  },
+  "final_gates": {
+    "map_jia": {
+      "candidate": "map_jia",
+      "candidate_valid_votes": 3,
+      "opponent_valid_votes": {
+        "map_yi": 2
+      },
+      "best_opponent_votes": 2,
+      "strict_lead_margin": 1,
+      "passes_worst_case": true,
+      "optimistic_if_voids_restored": 4
+    },
+    "map_yi": {
+      "candidate": "map_yi",
+      "candidate_valid_votes": 2,
+      "opponent_valid_votes": {
+        "map_jia": 3
+      },
+      "best_opponent_votes": 3,
+      "strict_lead_margin": -1,
+      "passes_worst_case": false,
+      "optimistic_if_voids_restored": 6
+    }
+  },
+  "roster_size": 6,
+  "tie_rule": "A pick matching any rack tied for the per-site maximum counts as the site's one vote.",
+  "alias_rule": "A confirming alias voids only the named map's cell at the canonical site; the opponent cell is retained.",
+  "posting_order_rule": "Alias confirmations and class openings are serialized by ledger seq (入账先后); each opening is admitted only if its target leads under the gate at that seq.",
+  "classes_opened": [
+    "CLS-001",
+    "CLS-002",
+    "CLS-003",
+    "CLS-004",
+    "CLS-005"
+  ],
+  "requests_blocked": [
+    "K-04",
+    "K-06"
+  ]
+}

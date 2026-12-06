@@ -1,0 +1,35 @@
+{
+  "commitment_sha256": "e6bda48f1c9fffee87343e6664c71091bb9b00558f9ff6729e8cddf4fa6284c2",
+  "commitment_material": {
+    "roster_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+    "sites": [
+      "clinic_back",
+      "hall_north",
+      "library_lane",
+      "market_west",
+      "plaza_edge",
+      "studio_row"
+    ],
+    "picks": {
+      "map_jia": {
+        "clinic_back": "compact_post",
+        "hall_north": "standard_loop",
+        "library_lane": "compact_post",
+        "market_west": "cargo_bay",
+        "plaza_edge": "cargo_bay",
+        "studio_row": "standard_loop"
+      },
+      "map_yi": {
+        "clinic_back": "compact_post",
+        "hall_north": "angled_rail",
+        "library_lane": "compact_post",
+        "market_west": "cargo_bay",
+        "plaza_edge": "cargo_bay",
+        "studio_row": "angled_rail"
+      }
+    }
+  },
+  "sealed_recommendations_file_sha256": "a53c7cc0ddaddb4955d5b7873c1a75d31cebe1b4d3c5050dee107c83ceacb9cc",
+  "sealed_at": "2026-12-06T08:30:00+08:00",
+  "rule": "Recommendations are sealed and hashed before the ground-truth rack modes are revealed."
+}

@@ -1,0 +1,235 @@
+{
+  "base_url": "http://127.0.0.1:18304",
+  "maps": {
+    "map_jia": {
+      "map_id": "map_jia",
+      "dataset": {
+        "id": "32747f04-c6d2-4465-be2a-94e01f739aac",
+        "name": "haixing-bike-rack-pilot-w39.json",
+        "checksum": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+        "row_count": 180,
+        "created_at": "2026-12-06T02:03:37.855177Z"
+      },
+      "run_id": "06ddb803-a0ae-4a4b-a5f8-f271f041399a",
+      "run_state": "succeeded",
+      "parameters": {
+        "dimensions": 2
+      },
+      "metrics": {
+        "total_inertia": 0.64963435,
+        "retained_inertia_share": 0.98957901
+      },
+      "handoff_rule": {
+        "action": "release_bike_rack_pilot_cards",
+        "metric": "retained_inertia_share",
+        "eligible": true,
+        "observed": 0.98957901,
+        "operator": ">=",
+        "threshold": 0.82,
+        "review_ids": [
+          "clinic_back:standard_loop",
+          "clinic_back:cargo_bay",
+          "hall_north:compact_post",
+          "hall_north:cargo_bay",
+          "library_lane:standard_loop",
+          "library_lane:cargo_bay",
+          "market_west:compact_post",
+          "market_west:angled_rail",
+          "market_west:standard_loop",
+          "plaza_edge:compact_post",
+          "plaza_edge:angled_rail",
+          "plaza_edge:standard_loop",
+          "studio_row:compact_post",
+          "studio_row:cargo_bay"
+        ],
+        "success_action": "release_bike_rack_pilot_cards",
+        "fallback_action": "collect_rack_dimension_counts"
+      },
+      "review": {
+        "verdict": "approve",
+        "note": "盲测图甲：二维CA保留惯量满足>=0.82门槛，列联表与宽度约束复核通过，批准作为候选对应图。",
+        "run_id": "06ddb803-a0ae-4a4b-a5f8-f271f041399a",
+        "reviewer": "reviewer",
+        "created_at": "2026-12-06T02:19:38.205476Z"
+      },
+      "release_dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "official_placements_cap6": {
+        "capacity": 6,
+        "items": [
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "association_lift": 0.7720552,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.71969863,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.33765564,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.70679235,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "market_west:cargo_bay",
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.65167797,
+            "side_clearance_margin_cm": 65
+          },
+          {
+            "id": "studio_row:standard_loop",
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.31274159,
+            "side_clearance_margin_cm": 44
+          }
+        ],
+        "rack_type_slots": {
+          "compact_post": 2,
+          "cargo_bay": 2,
+          "standard_loop": 2
+        },
+        "deferred_sites": [],
+        "no_supported_rack_sites": [],
+        "unused_slots": 0
+      }
+    },
+    "map_yi": {
+      "map_id": "map_yi",
+      "dataset": {
+        "id": "7bac5017-2189-4883-96d5-17c0032dd229",
+        "name": "haixing-bike-rack-ca-w38.json",
+        "checksum": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+        "row_count": 180,
+        "created_at": "2026-12-06T02:19:38.216317Z"
+      },
+      "run_id": "c41abd32-c112-47be-85aa-54482b743fcc",
+      "run_state": "succeeded",
+      "parameters": {
+        "dimensions": 2
+      },
+      "metrics": {
+        "total_inertia": 0.58612914,
+        "retained_inertia_share": 0.99261069
+      },
+      "handoff_rule": {
+        "action": "release_bike_rack_pilot_cards",
+        "metric": "retained_inertia_share",
+        "eligible": true,
+        "observed": 0.99261069,
+        "operator": ">=",
+        "threshold": 0.82,
+        "review_ids": [
+          "clinic-back-w38:angled_rail",
+          "clinic-back-w38:standard_loop",
+          "clinic-back-w38:cargo_bay",
+          "hall-north-old:compact_post",
+          "hall-north-old:cargo_bay",
+          "library_lane:standard_loop",
+          "library_lane:cargo_bay",
+          "market-west-old:compact_post",
+          "market-west-old:angled_rail",
+          "market-west-old:standard_loop",
+          "plaza_edge:compact_post",
+          "plaza_edge:angled_rail",
+          "plaza_edge:standard_loop",
+          "studio-row-old:compact_post",
+          "studio-row-old:cargo_bay"
+        ],
+        "success_action": "release_bike_rack_pilot_cards",
+        "fallback_action": "collect_rack_dimension_counts"
+      },
+      "review": {
+        "verdict": "approve",
+        "note": "盲测图乙：W38二维CA保留惯量满足>=0.82门槛，别名点位待盲测流程另行核账，批准作为候选对应图。",
+        "run_id": "c41abd32-c112-47be-85aa-54482b743fcc",
+        "reviewer": "reviewer",
+        "created_at": "2026-12-06T02:19:38.730530Z"
+      },
+      "release_dataset_sha256": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+      "official_placements_cap6_on_w38_sites": {
+        "capacity": 6,
+        "items": [
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.83051835,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "market-west-old:cargo_bay",
+            "site": "market-west-old",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.7488962,
+            "side_clearance_margin_cm": 65
+          },
+          {
+            "id": "hall-north-old:angled_rail",
+            "site": "hall-north-old",
+            "rack_type": "angled_rail",
+            "target_size": "standard",
+            "association_lift": 0.21552992,
+            "side_clearance_margin_cm": 30
+          },
+          {
+            "id": "clinic-back-w38:compact_post",
+            "site": "clinic-back-w38",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.74440988,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.70365081,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "studio-row-old:angled_rail",
+            "site": "studio-row-old",
+            "rack_type": "angled_rail",
+            "target_size": "standard",
+            "association_lift": 0.20213468,
+            "side_clearance_margin_cm": 59
+          }
+        ],
+        "rack_type_slots": {
+          "compact_post": 2,
+          "cargo_bay": 2,
+          "angled_rail": 2
+        },
+        "deferred_sites": [],
+        "no_supported_rack_sites": [],
+        "unused_slots": 0
+      }
+    }
+  },
+  "status": "registered"
+}

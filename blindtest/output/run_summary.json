@@ -1,0 +1,147 @@
+{
+  "status": "complete",
+  "api_registration": "registered",
+  "champion_map_id": "map_jia",
+  "champion_label": "图甲·W39全量对应图",
+  "final_scoreboard": {
+    "map_jia": {
+      "hits": 3,
+      "misses": 2,
+      "unknown": 1,
+      "valid_votes": 3
+    },
+    "map_yi": {
+      "hits": 2,
+      "misses": 0,
+      "unknown": 4,
+      "valid_votes": 2
+    }
+  },
+  "classes_opened": [
+    {
+      "class_id": "CLS-001",
+      "map_id": "map_yi",
+      "capacity": 6,
+      "class_artifact": "output/classes/CLS-001.json"
+    },
+    {
+      "class_id": "CLS-002",
+      "map_id": "map_yi",
+      "capacity": 4,
+      "class_artifact": "output/classes/CLS-002.json"
+    },
+    {
+      "class_id": "CLS-003",
+      "map_id": "map_yi",
+      "capacity": 6,
+      "class_artifact": "output/classes/CLS-003.json"
+    },
+    {
+      "class_id": "CLS-004",
+      "map_id": "map_jia",
+      "capacity": 6,
+      "class_artifact": "output/classes/CLS-004.json"
+    },
+    {
+      "class_id": "CLS-005",
+      "map_id": "map_jia",
+      "capacity": 6,
+      "class_artifact": "output/classes/CLS-005.json"
+    }
+  ],
+  "requests_blocked": [
+    {
+      "request_id": "K-04",
+      "map_id": "map_yi",
+      "reason": "tie_no_leader"
+    },
+    {
+      "request_id": "K-06",
+      "map_id": "map_jia",
+      "reason": "tie_no_leader"
+    }
+  ],
+  "alias_effects": [
+    {
+      "record_id": "AL-W38-H01",
+      "map_id": "map_yi",
+      "alias": "hall-north-old",
+      "canonical_site": "hall_north",
+      "confirms_training": true,
+      "evidence": "别名登记册晚到页：W38 训练批次以 hall-north-old 录入的 30 行即 hall_north 点位观测，证实图乙用该点训练过",
+      "seq": 7,
+      "applied": true,
+      "effect": "cell map_yi@hall_north hit -> unknown"
+    },
+    {
+      "record_id": "AL-W38-S02",
+      "map_id": "map_yi",
+      "alias": "studio-row-old",
+      "canonical_site": "studio_row",
+      "confirms_training": true,
+      "evidence": "W38 批次 studio-row-old 键与 studio_row 同一停车点，证实图乙用该点训练过",
+      "seq": 10,
+      "applied": true,
+      "effect": "cell map_yi@studio_row hit -> unknown"
+    },
+    {
+      "record_id": "AL-W38-C03",
+      "map_id": "map_yi",
+      "alias": "clinic-back-w38",
+      "canonical_site": "clinic_back",
+      "confirms_training": true,
+      "evidence": "W38 批次 clinic-back-w38 即 clinic_back，证实图乙用该点训练过",
+      "seq": 13,
+      "applied": true,
+      "effect": "cell map_yi@clinic_back hit -> unknown"
+    },
+    {
+      "record_id": "AL-W39-L04",
+      "map_id": "map_jia",
+      "alias": "lib-lane-03",
+      "canonical_site": "library_lane",
+      "confirms_training": true,
+      "evidence": "晚到别名页证实 lib-lane-03 即 library_lane；图甲训练批次 haixing-bike-rack-pilot-w39.json 与盲测名单同批同 SHA，确用该点训练，图甲此票记未知；图乙在该点的有效票保留",
+      "seq": 16,
+      "applied": true,
+      "effect": "cell map_jia@library_lane hit -> unknown"
+    },
+    {
+      "record_id": "AL-W38-M05",
+      "map_id": "map_yi",
+      "alias": "market-west-old",
+      "canonical_site": "market_west",
+      "confirms_training": true,
+      "evidence": "W38 批次 market-west-old 即 market_west，证实图乙用该点训练过",
+      "seq": 19,
+      "applied": true,
+      "effect": "cell map_yi@market_west hit -> unknown"
+    },
+    {
+      "record_id": "AL-X-UNVERIFIED-06",
+      "map_id": "map_jia",
+      "alias": "market-west-claim",
+      "canonical_site": "market_west",
+      "confirms_training": false,
+      "evidence": "来源不明的转抄别名条，无法与图甲训练清单或点位登记互相印证，不构成训练证实，不改变任何票",
+      "seq": 20,
+      "applied": false,
+      "effect": "record_does_not_confirm_training_no_change"
+    }
+  ],
+  "ledger_records": 23,
+  "chain_valid": true,
+  "commitment_sha256": "e6bda48f1c9fffee87343e6664c71091bb9b00558f9ff6729e8cddf4fa6284c2",
+  "outputs": [
+    "sealed_recommendations.json",
+    "seal.commitment.json",
+    "reveal.json",
+    "votes.json",
+    "ledger.jsonl",
+    "score_readback.jsonl",
+    "verdict.json",
+    "ledger_verify.json",
+    "run_report.md",
+    "classes/"
+  ]
+}

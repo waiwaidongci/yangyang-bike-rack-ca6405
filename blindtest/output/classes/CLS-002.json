@@ -1,0 +1,130 @@
+{
+  "class_id": "CLS-002",
+  "request_id": "K-02",
+  "request_seq": 5,
+  "map_id": "map_yi",
+  "map_label": "图乙·W38邻区对应图",
+  "map_run_ref": {
+    "source": "backend-api",
+    "run_id": "c41abd32-c112-47be-85aa-54482b743fcc",
+    "dataset_id": "7bac5017-2189-4883-96d5-17c0032dd229",
+    "dataset_name": "haixing-bike-rack-ca-w38.json",
+    "dataset_sha256": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+    "retained_inertia_share_api": 0.99261069,
+    "gate_threshold": 0.82,
+    "gate_eligible": true,
+    "review_verdict": "approve",
+    "reviewer": "reviewer",
+    "review_note": "盲测图乙：W38二维CA保留惯量满足>=0.82门槛，别名点位待盲测流程另行核账，批准作为候选对应图。",
+    "review_created_at": "2026-12-06T02:19:38.730530Z",
+    "release": "/api/runs/c41abd32-c112-47be-85aa-54482b743fcc/release",
+    "retained_inertia_share_local": 0.99261069
+  },
+  "dataset_name": "haixing-bike-rack-ca-w38.json",
+  "dataset_sha256": "6f33269c80bd7d83e2f7cdccd589e8f9510e4182001014dfd3639a0bcc2ad66f",
+  "dimensions": 2,
+  "capacity": 4,
+  "capacity_unit": "one_rack_trial_at_one_site",
+  "opened_because": "full-roster worst-case strict lead at posting time",
+  "score_snapshot_at_opening": {
+    "scoreboard": {
+      "map_jia": {
+        "hits": 4,
+        "misses": 2,
+        "unknown": 0,
+        "valid_votes": 4
+      },
+      "map_yi": {
+        "hits": 6,
+        "misses": 0,
+        "unknown": 0,
+        "valid_votes": 6
+      }
+    },
+    "leader": "map_yi",
+    "gates": {
+      "map_jia": {
+        "candidate": "map_jia",
+        "candidate_valid_votes": 4,
+        "opponent_valid_votes": {
+          "map_yi": 6
+        },
+        "best_opponent_votes": 6,
+        "strict_lead_margin": -2,
+        "passes_worst_case": false,
+        "optimistic_if_voids_restored": 4
+      },
+      "map_yi": {
+        "candidate": "map_yi",
+        "candidate_valid_votes": 6,
+        "opponent_valid_votes": {
+          "map_jia": 4
+        },
+        "best_opponent_votes": 4,
+        "strict_lead_margin": 2,
+        "passes_worst_case": true,
+        "optimistic_if_voids_restored": 6
+      }
+    }
+  },
+  "worst_case_gate": {
+    "candidate": "map_yi",
+    "candidate_valid_votes": 6,
+    "opponent_valid_votes": {
+      "map_jia": 4
+    },
+    "best_opponent_votes": 4,
+    "strict_lead_margin": 2,
+    "passes_worst_case": true,
+    "optimistic_if_voids_restored": 6
+  },
+  "handoff": {
+    "items": [
+      {
+        "id": "library_lane:compact_post",
+        "site": "library_lane",
+        "rack_type": "compact_post",
+        "target_size": "compact",
+        "association_lift": 0.79760681,
+        "side_clearance_margin_cm": 25
+      },
+      {
+        "id": "plaza_edge:cargo_bay",
+        "site": "plaza_edge",
+        "rack_type": "cargo_bay",
+        "target_size": "longtail",
+        "association_lift": 0.71332166,
+        "side_clearance_margin_cm": 15
+      },
+      {
+        "id": "hall_north:angled_rail",
+        "site": "hall_north",
+        "rack_type": "angled_rail",
+        "target_size": "standard",
+        "association_lift": 0.19705071,
+        "side_clearance_margin_cm": 30
+      },
+      {
+        "id": "clinic_back:compact_post",
+        "site": "clinic_back",
+        "rack_type": "compact_post",
+        "target_size": "folding",
+        "association_lift": 0.74045884,
+        "side_clearance_margin_cm": 32
+      }
+    ],
+    "capacity_unit": "one_rack_trial_at_one_site",
+    "rack_type_slots": {
+      "compact_post": 2,
+      "cargo_bay": 1,
+      "angled_rail": 1
+    },
+    "unused_slots": 0,
+    "deferred_sites": [
+      "market_west",
+      "studio_row"
+    ],
+    "no_supported_rack_sites": []
+  },
+  "handoff_sha256": "5bb5ee059f06b90162c2affcb2e074dec3dfe74fe09a5d6a193c6c7303448343"
+}

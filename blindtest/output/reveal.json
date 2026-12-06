@@ -1,0 +1,77 @@
+{
+  "revealed_at": "2026-12-06T08:31:00+08:00",
+  "truth": {
+    "clinic_back": {
+      "rack_totals": {
+        "angled_rail": 48,
+        "cargo_bay": 26,
+        "compact_post": 127,
+        "standard_loop": 64
+      },
+      "top_visits": 127,
+      "winner_set": [
+        "compact_post"
+      ]
+    },
+    "hall_north": {
+      "rack_totals": {
+        "angled_rail": 87,
+        "cargo_bay": 81,
+        "compact_post": 35,
+        "standard_loop": 67
+      },
+      "top_visits": 87,
+      "winner_set": [
+        "angled_rail"
+      ]
+    },
+    "library_lane": {
+      "rack_totals": {
+        "angled_rail": 43,
+        "cargo_bay": 19,
+        "compact_post": 127,
+        "standard_loop": 65
+      },
+      "top_visits": 127,
+      "winner_set": [
+        "compact_post"
+      ]
+    },
+    "market_west": {
+      "rack_totals": {
+        "angled_rail": 31,
+        "cargo_bay": 96,
+        "compact_post": 37,
+        "standard_loop": 74
+      },
+      "top_visits": 96,
+      "winner_set": [
+        "cargo_bay"
+      ]
+    },
+    "plaza_edge": {
+      "rack_totals": {
+        "angled_rail": 73,
+        "cargo_bay": 154,
+        "compact_post": 26,
+        "standard_loop": 42
+      },
+      "top_visits": 154,
+      "winner_set": [
+        "cargo_bay"
+      ]
+    },
+    "studio_row": {
+      "rack_totals": {
+        "angled_rail": 86,
+        "cargo_bay": 75,
+        "compact_post": 35,
+        "standard_loop": 68
+      },
+      "top_visits": 86,
+      "winner_set": [
+        "angled_rail"
+      ]
+    }
+  }
+}
